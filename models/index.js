@@ -20,7 +20,7 @@ if (config.use_env_variable) {
   url.searchParams.delete('sslmode');
 
   sequelize = new Sequelize(url.toString(), {
-    ..config,
+    ...config,
     dialect: 'postgres',
     dialectModule: pg,
     dialectOptions: {
