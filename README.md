@@ -1,23 +1,23 @@
 AUTH REGISTER : 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b79c0ae5-8b1a-45c6-9651-0770a56dded3" />
+<img width="1917" height="838" alt="image" src="https://github.com/user-attachments/assets/b0d30e1f-d2fc-4074-a4cf-53ca66323e33" />
 
 AUTH LOGIN :
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d45388ca-01b1-4634-92f6-87edd30ab3e5" />
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/9286bd94-6a49-4112-9a51-6ff1a4b00685" />
 
 Komik - CREATE PROTECTED :
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/44d0a9e6-a1fe-4832-bc98-a34cd41f6ad1" />
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/fda1d472-b92b-40e5-ad22-27c38deaf435" />
 
 Komik - GET ALL :
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d643ea07-2f44-4124-a97c-543828329fad" />
+<img width="1917" height="935" alt="image" src="https://github.com/user-attachments/assets/02da042e-d212-42a3-acca-6cf03a927100" />
 
 Komik - GET BY ID :
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/def0bb57-366f-4316-9d4b-ba92986d9d1a" />
+<img width="1917" height="880" alt="image" src="https://github.com/user-attachments/assets/f692096a-70ab-4276-8ceb-e0b09242070b" />
 
 Komik - UPDATE PROTECTED : 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ca572bcf-beae-4649-8a71-fa042e346ee5" />
+<img width="1917" height="890" alt="image" src="https://github.com/user-attachments/assets/0f14143b-1f68-4ab1-bcbf-6c1cc0bbfaed" />
 
 Komik - DELETE PROTECTED :
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/43e4bef6-6d1d-4c02-8162-a33bcbf72a54" />
+<img width="1917" height="778" alt="image" src="https://github.com/user-attachments/assets/dac0ca4c-5d67-4b44-9ff6-8766c09cbe8d" />
 
 
 
