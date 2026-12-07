@@ -33,4 +33,10 @@ app.use(async (req, res, next) => {
 
 app.use('/api', require('./routes/api'));
 
+// Only listen when run directly (local dev). On Vercel the app is imported as a handler.
+if (require.main === module) {
+    const PORT = process.env.PORT || 3000;
+    app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+}
+
 module.exports = app;

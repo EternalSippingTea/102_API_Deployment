@@ -1,4 +1,3 @@
-const { Model } = require('sequelize');
 const db = require('../models');
 
 async function connectDatabase() {
@@ -8,11 +7,11 @@ async function connectDatabase() {
 
         await db.sequelize.sync({ alter: true });
         console.log('Database synchronized');
-
-    } catch(err) { 
+    } catch (err) {
         console.error('Database connection failed:', err.message);
-        process.exit(1);
-
+        // Rethrow instead of process.exit so the caller can respond with 500
+        // and retry on the next request (process.exit kills the serverless function).
+        throw err;
     }
 }
 
